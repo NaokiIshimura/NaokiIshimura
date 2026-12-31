@@ -3,7 +3,7 @@ import base64, datetime, json, os, pathlib, sys, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 USER = os.environ.get("USER_LOGIN", "NaokiIshimura")
-PLACES = [("town", "灯りの街"), ("leaf", "落ち葉の道"), ("forest", "夜の森"), ("garden", "空の遺跡"), ("water", "水鏡の浅瀬")]
+PLACES = ["town", "leaf", "forest", "garden", "water"]
 STAGE = 200  # 1つの景色を抜けるのに必要な歩数
 LAP = STAGE * len(PLACES)
 W, H, TILE = 840, 270, 168
@@ -43,20 +43,18 @@ def draw(total, week):
     x = 24 + (W - 48) * inside / LAP
     font = "font-family=\"'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif\""
     out = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="これまで{total}歩。いまは{PLACES[at][1]}">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="これまで{total}歩">',
         "<style>@keyframes b{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}@keyframes g{0%,100%{opacity:.25}50%{opacity:.7}}"
         ".t{animation:b 1.6s ease-in-out infinite}.g{animation:g 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.t,.g{animation:none}}</style>",
         f'<clipPath id="r"><rect width="{W}" height="{H}" rx="12"/></clipPath><linearGradient id="d" x2="0" y2="1"><stop offset=".35" stop-color="#0a0818" stop-opacity="0"/><stop offset="1" stop-color="#0a0818" stop-opacity=".92"/></linearGradient><g clip-path="url(#r)">',
     ]
-    for i, (key, name) in enumerate(PLACES):
+    for i, key in enumerate(PLACES):
         data = base64.b64encode((ROOT / "assets/steps" / f"{key}.jpg").read_bytes()).decode()
         out.append(f'<svg x="{i * TILE}" width="{TILE}" height="{H}"><image href="data:image/jpeg;base64,{data}" x="-42" width="252" height="270"/>')
         if i > at:
             out.append(f'<rect width="{TILE}" height="{H}" fill="#0a0818" opacity=".62"/>')
         out.append("</svg>")
     out.append(f'<rect width="{W}" height="{H}" fill="url(#d)"/>')
-    for i, (key, name) in enumerate(PLACES):
-        out.append(f'<text x="{i * TILE + TILE / 2}" y="26" text-anchor="middle" font-size="14" fill="#fff" stroke="#0a0818" stroke-width="3" paint-order="stroke" opacity="{1 if i <= at else .6}" {font}>{name}</text>')
     out += [
         f'<path d="M24 196H{W - 24}" stroke="#fff" stroke-opacity=".3" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/>',
         f'<path d="M24 196H{x:.1f}" stroke="#ffd58a" stroke-width="3" stroke-linecap="round"/>',
