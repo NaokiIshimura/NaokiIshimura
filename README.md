@@ -2,6 +2,8 @@
 
 ## 🎮 つくったもの
 
+インストールなしで、ブラウザですぐ遊べる無料のゲームを作っています。
+
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://nacn.app/ja/isekai-sanpo"><img src="./assets/found/isekai-sanpo.jpg" width="100%" alt="異世界散歩"></a><br><b>異世界散歩</b><br>4つの異世界を歩く、3Dのヒーリング</td>
