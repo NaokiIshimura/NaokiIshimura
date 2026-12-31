@@ -28,14 +28,12 @@
 
 <a href="https://www.youtube.com/channel/UCgEsz9tVYnCFSxs6-QNu_5Q"><img src="https://img.shields.io/badge/nacn%20studio-チャンネルを見る-2b2150?style=for-the-badge&logo=youtube&logoColor=white&labelColor=c4302b" alt="YouTube の nacn studio を見る"></a>
 
-## 👣 歩み
+## 🛠️ etc.
 
 <p>
   <img alt="GitHub の統計" height="150" src="./stats/github-stats.svg">
   <img alt="よく使う言語" height="150" src="./stats/top-langs.svg">
 </p>
-
-## 🛠️ 使っている技術
 
 **AI**<br>
 <img src="https://img.shields.io/badge/Claude%20Code-2b2150?style=flat-square&logo=claude&logoColor=ffd58a" alt="Claude Code"> <img src="https://img.shields.io/badge/Codex-2b2150?style=flat-square&logo=codex&logoColor=ffd58a" alt="Codex"> <img src="https://img.shields.io/badge/GitHub%20Copilot-2b2150?style=flat-square&logo=githubcopilot&logoColor=ffd58a" alt="GitHub Copilot"> <img src="https://img.shields.io/badge/Cline-2b2150?style=flat-square&logo=cline&logoColor=ffd58a" alt="Cline"> <img src="https://img.shields.io/badge/Roo%20Code-2b2150?style=flat-square&logo=roocode&logoColor=ffd58a" alt="Roo Code">
