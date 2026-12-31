@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - .github/workflows/update-stats.yml
+      - scripts/steps.py
  
 permissions:
   contents: write
@@ -49,6 +50,11 @@ jobs:
           fetch "$BASE/api/top-langs/?username=$USER&layout=compact&count_private=true&show_icons=true&theme=tokyonight" stats/top-langs.svg
  
           ls stats/*.svg >/dev/null 2>&1 || { echo "::error::カードを1枚も取得できませんでした"; exit 1; }
+ 
+      - name: Draw steps
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/steps.py || echo "::warning::歩数を取得できなかったため既存の絵を維持"
  
       - name: Commit
         run: |
