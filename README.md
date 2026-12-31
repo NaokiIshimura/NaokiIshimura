@@ -141,8 +141,8 @@
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://nacn.app/ja/isekai-sanpo"><img src="./assets/found/isekai-sanpo.jpg" width="100%" alt="異世界散歩"></a><br><b>異世界散歩</b><br>4つの異世界を歩く、3Dのヒーリング</td>
-<td width="33%" valign="top"><a href="https://nacn.app/ja/ochiba-michi"><img src="./assets/found/ochiba-michi.jpg" width="100%" alt="道と落ち葉"></a><br><b>道と落ち葉</b><br>朝日のさす秋の林をゆっくり歩く</td>
-<td width="33%" valign="top"><a href="https://nacn.app/ja/mongen-chari"><img src="./assets/found/mongen-chari.jpg" width="100%" alt="門限チャリ"></a><br><b>門限チャリ</b><br>本物の地図の街を走る自転車ゲーム</td>
+<td width="33%" valign="top"><a href="https://nacn.app/ja/sashimi-tanpopo"><img src="./assets/found/sashimi-tanpopo.jpg" width="100%" alt="お刺身、タンポポのせます。"></a><br><b>お刺身、タンポポのせます。</b><br>流れる刺身に花をのせるリズムゲーム</td>
+<td width="33%" valign="top"><a href="https://nacn.app/ja/no-lemon"><img src="./assets/found/no-lemon.jpg" width="100%" alt="レモン、かけないで"></a><br><b>レモン、かけないで</b><br>唐揚げに伸びるレモンの手を止めるゲーム</td>
 </tr>
 </table>
 
