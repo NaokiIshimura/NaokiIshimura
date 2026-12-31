@@ -14,6 +14,20 @@
 
 ほかのゲームとツールは [nacn.app](https://nacn.app/ja/) にあります。
 
+## 📺 YouTube
+
+[nacn studio](https://www.youtube.com/channel/UCgEsz9tVYnCFSxs6-QNu_5Q) で、ゲームづくりの裏側や、AIを使った開発の話を動画にしています。
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=kijCyD14eEA"><img src="https://i.ytimg.com/vi/kijCyD14eEA/mqdefault.jpg" width="100%" alt="ブラウザゲームブームに乗って、唐揚げをレモンから守るゲームを作ってみた"></a><br>ブラウザゲームブームに乗って、唐揚げをレモンから守るゲームを作ってみた</td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=jiCmFiG4e9Q"><img src="https://i.ytimg.com/vi/jiCmFiG4e9Q/mqdefault.jpg" width="100%" alt="AdSenseの審査に落ちたけど、めげずにお刺身にタンポポをのせるゲームを作ってみた"></a><br>AdSenseの審査に落ちたけど、めげずにお刺身にタンポポをのせるゲームを作ってみた</td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=U9ZO8Hu9_Pw"><img src="https://i.ytimg.com/vi/U9ZO8Hu9_Pw/mqdefault.jpg" width="100%" alt="「Claude Code、もう追えない…」人へ。2026年の進化を3分で総まとめ"></a><br>「Claude Code、もう追えない…」人へ。2026年の進化を3分で総まとめ</td>
+</tr>
+</table>
+
+<a href="https://www.youtube.com/channel/UCgEsz9tVYnCFSxs6-QNu_5Q"><img src="https://img.shields.io/badge/nacn%20studio-チャンネルを見る-2b2150?style=for-the-badge&logo=youtube&logoColor=white&labelColor=c4302b" alt="YouTube の nacn studio を見る"></a>
+
 ## 👣 歩み
 
 コミットなどの活動1回が、旅人の1歩になります。毎日自動で進みます。
