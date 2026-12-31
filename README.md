@@ -20,9 +20,9 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=kijCyD14eEA"><img src="https://i.ytimg.com/vi/kijCyD14eEA/mqdefault.jpg" width="100%" alt="ブラウザゲームブームに乗って、唐揚げをレモンから守るゲームを作ってみた"></a><br>ブラウザゲームブームに乗って、唐揚げをレモンから守るゲームを作ってみた</td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=jiCmFiG4e9Q"><img src="https://i.ytimg.com/vi/jiCmFiG4e9Q/mqdefault.jpg" width="100%" alt="AdSenseの審査に落ちたけど、めげずにお刺身にタンポポをのせるゲームを作ってみた"></a><br>AdSenseの審査に落ちたけど、めげずにお刺身にタンポポをのせるゲームを作ってみた</td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=U9ZO8Hu9_Pw"><img src="https://i.ytimg.com/vi/U9ZO8Hu9_Pw/mqdefault.jpg" width="100%" alt="「Claude Code、もう追えない…」人へ。2026年の進化を3分で総まとめ"></a><br>「Claude Code、もう追えない…」人へ。2026年の進化を3分で総まとめ</td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=bS56ZnVCdto"><img src="https://i.ytimg.com/vi/bS56ZnVCdto/mqdefault.jpg" width="100%" alt="見張らなくても進む！Claude Code生みの親の12のコツ【ずんだもん・四国めたん解説】"></a><br>見張らなくても進む！Claude Code生みの親の12のコツ【ずんだもん・四国めたん解説】</td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=kijCyD14eEA"><img src="https://i.ytimg.com/vi/kijCyD14eEA/mqdefault.jpg" width="100%" alt="ブラウザゲームブームに乗って、唐揚げをレモンから守るゲームを作ってみた"></a><br>ブラウザゲームブームに乗って、唐揚げをレモンから守るゲームを作ってみた</td>
 </tr>
 </table>
 
