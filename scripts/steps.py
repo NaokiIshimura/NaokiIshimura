@@ -3,7 +3,7 @@ import base64, datetime, json, os, pathlib, sys, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 USER = os.environ.get("USER_LOGIN", "NaokiIshimura")
-PLACES = ["town", "leaf", "forest", "garden", "water"]
+PLACES = ["leaf", "garden", "water", "town", "forest"]  # 朝・昼・夕方・宵・夜の順
 STAGE = 200  # 1つの景色を抜けるのに必要な歩数
 LAP = STAGE * len(PLACES)
 W, H, TILE = 840, 270, 168
@@ -39,21 +39,19 @@ def count():
 
 def draw(total, week):
     lap, inside = divmod(total, LAP)
-    at = inside // STAGE
     x = 24 + (W - 48) * inside / LAP
     font = "font-family=\"'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif\""
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="これまで{total}歩">',
         "<style>@keyframes b{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}@keyframes g{0%,100%{opacity:.25}50%{opacity:.7}}"
         ".t{animation:b 1.6s ease-in-out infinite}.g{animation:g 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.t,.g{animation:none}}</style>",
-        f'<clipPath id="r"><rect width="{W}" height="{H}" rx="12"/></clipPath><linearGradient id="d" x2="0" y2="1"><stop offset=".35" stop-color="#0a0818" stop-opacity="0"/><stop offset="1" stop-color="#0a0818" stop-opacity=".92"/></linearGradient><g clip-path="url(#r)">',
+        f'<clipPath id="r"><rect width="{W}" height="{H}" rx="12"/></clipPath><linearGradient id="d" x2="0" y2="1"><stop offset=".5" stop-color="#0a0818" stop-opacity="0"/><stop offset="1" stop-color="#0a0818" stop-opacity=".92"/></linearGradient><linearGradient id="f"><stop stop-color="#000"/><stop offset=".33" stop-color="#fff"/></linearGradient><mask id="m"><rect width="252" height="270" fill="url(#f)"/></mask><g clip-path="url(#r)">',
     ]
     for i, key in enumerate(PLACES):
         data = base64.b64encode((ROOT / "assets/steps" / f"{key}.jpg").read_bytes()).decode()
-        out.append(f'<svg x="{i * TILE}" width="{TILE}" height="{H}"><image href="data:image/jpeg;base64,{data}" x="-42" width="252" height="270"/>')
-        if i > at:
-            out.append(f'<rect width="{TILE}" height="{H}" fill="#0a0818" opacity=".62"/>')
-        out.append("</svg>")
+        # 左端を前の景色に溶かして、時間が流れるようにつなぐ
+        mask = ' mask="url(#m)"' if i else ""
+        out.append(f'<g transform="translate({i * TILE - 42})"{mask}><image href="data:image/jpeg;base64,{data}" width="252" height="270"/></g>')
     out.append(f'<rect width="{W}" height="{H}" fill="url(#d)"/>')
     out += [
         f'<path d="M24 196H{W - 24}" stroke="#fff" stroke-opacity=".3" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/>',
