@@ -30,10 +30,6 @@
 
 ## 👣 歩み
 
-コミットなどの活動1回が、旅人の1歩になります。毎日自動で進みます。
-
-<img src="./stats/steps.svg" width="100%" alt="活動の数だけ、旅人が朝から夜へ道を進む絵">
-
 <p>
   <img alt="GitHub の統計" height="150" src="./stats/github-stats.svg">
   <img alt="よく使う言語" height="150" src="./stats/top-langs.svg">
