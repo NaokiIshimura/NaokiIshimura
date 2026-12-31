@@ -2,7 +2,7 @@
 
 ## 🎮 つくったもの
 
-インストールなしで、ブラウザですぐ遊べる無料のゲームを作っています。
+[nacn.app](https://nacn.app/ja/) で、ブラウザですぐ遊べる無料のゲームやツールを公開しています。
 
 <table>
 <tr>
@@ -11,8 +11,6 @@
 <td width="33%" valign="top"><a href="https://nacn.app/ja/no-lemon"><img src="./assets/found/no-lemon.jpg" width="100%" alt="レモン、かけないで"></a><br><b>レモン、かけないで</b><br>唐揚げに伸びるレモンの手を止めるゲーム</td>
 </tr>
 </table>
-
-ほかのゲームとツールは [nacn.app](https://nacn.app/ja/) にあります。
 
 ## 📺 YouTube
 
